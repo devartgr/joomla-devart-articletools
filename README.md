@@ -4,7 +4,7 @@ Joomla 6 article suite for module positions inside articles, intro styling, edit
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-2.3.7-orange)
+![Release](https://img.shields.io/badge/Version-2.3.8-orange)
 ![License](https://img.shields.io/badge/License-GPLv3-red)
 
 ---
@@ -19,11 +19,18 @@ Designed for reliability, performance, Joomla-native architecture, and safe coex
 
 ---
 
-## Version 2.3.7
+## Version 2.3.8
 
-DevArt Article Tools **2.3.7** is the current **public** release.
+DevArt Article Tools **2.3.8** is the current **public** release.
 
-### Highlights in 2.3.7
+### Highlights in 2.3.8
+
+**Listings**
+- Cards layout: choose **1 or 2 columns** (Options, menu, native DevArt Fast Listing tab)
+- Default remains **1 column** (same look as before)
+- 2-column grid stacks image above text inside each card; small screens always use one column
+
+### From 2.3.7
 
 **Schema**
 - Article / NewsArticle / BlogPosting `author` auto-filled: rule → Options default author (global override) → `created_by_alias` → DevArt Authors profile → Joomla user name
@@ -196,9 +203,9 @@ Package ID: `pkg_devartarticletools`
 
 Download the latest release:
 
-[`pkg_devartarticletools_v2.3.7.zip`](https://github.com/devartgr/joomla-devart-articletools/releases/download/v2.3.7/pkg_devartarticletools_v2.3.7.zip)
+[`pkg_devartarticletools_v2.3.8.zip`](https://github.com/devartgr/joomla-devart-articletools/releases/download/v2.3.8/pkg_devartarticletools_v2.3.8.zip)
 
-SHA-256: `9a2a80c6246090eb89fe766ba2a6ed7a02880d1e8847857838850469046b82be`
+SHA-256: `1a87fd3de029830e7277337ae2dcbf00ca3e7d0c4388451aa0f21718f51bd812`
 
 Install via **System → Install → Extensions**.
 
@@ -206,15 +213,15 @@ Do **not** install the old standalone `plg_content_devartarticletools_v*.zip` on
 
 ### Upgrade from 2.3.x
 
-Install **`pkg_devartarticletools_v2.3.7.zip`** over the previous suite package (or Joomla Update).
+Install **`pkg_devartarticletools_v2.3.8.zip`** over the previous suite package (or Joomla Update).
 
 ### Upgrade from 2.2.x
 
-Install **`pkg_devartarticletools_v2.3.7.zip`** over 2.2.x (or update stepwise via Joomla Update).
+Install **`pkg_devartarticletools_v2.3.8.zip`** over 2.2.x (or update stepwise via Joomla Update).
 
 ### Upgrade from 2.1.x
 
-Install **`pkg_devartarticletools_v2.3.7.zip`** over 2.1.x (or update stepwise via Joomla Update).
+Install **`pkg_devartarticletools_v2.3.8.zip`** over 2.1.x (or update stepwise via Joomla Update).
 
 ### Upgrade from plugin 1.0.3
 
@@ -300,12 +307,12 @@ Repository validation does not replace Joomla runtime QA.
 
 ---
 
-## Integrity (2.3.7)
+## Integrity (2.3.8)
 
 | | |
 |---|---|
-| **File** | `pkg_devartarticletools_v2.3.7.zip` |
-| **SHA-256** | `9a2a80c6246090eb89fe766ba2a6ed7a02880d1e8847857838850469046b82be` |
+| **File** | `pkg_devartarticletools_v2.3.8.zip` |
+| **SHA-256** | `1a87fd3de029830e7277337ae2dcbf00ca3e7d0c4388451aa0f21718f51bd812` |
 
 ---
 

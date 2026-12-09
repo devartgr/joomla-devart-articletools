@@ -5,6 +5,23 @@
     <changelog>
         <element>pkg_devartarticletools</element>
         <type>package</type>
+        <version>2.3.8</version>
+
+        <fix>
+            <item>Listings cards: Options / menu / native DevArt tab choice for 1 or 2 columns (default 1 — unchanged look)</item>
+            <item>Listings cards: 2-column grid stacks image above text inside each card; mobile always one column</item>
+        </fix>
+
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Install pkg_devartarticletools_v2.3.8.zip over 2.3.7 (or any 2.3.x / 2.2.x)</item>
+            <item>SHA-256: 1a87fd3de029830e7277337ae2dcbf00ca3e7d0c4388451aa0f21718f51bd812</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartarticletools</element>
+        <type>package</type>
         <version>2.3.7</version>
 
         <fix>
